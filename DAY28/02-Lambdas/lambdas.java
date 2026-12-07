@@ -47,6 +47,17 @@ do not focus on objects also focus on methods because functional interfaces are 
            for(Student s:l1){
             System.out.println(s.age+" ,"+s.name+" ,"+s.marks);
         }
+
+       TreeSet<Student>m1=new TreeSet<>();
+        m1.add(new Student(12,"Ajay",34));
+         m1.add(new Student(12,"Vivek",35));
+          m1.add(new Student(12,"Rahul",64));
+
+        //   Collections.sort(m1,(a1,a2)->{
+        //         return a1.compareTo(a2);
+        //   });
+
+
     }
     
 }
