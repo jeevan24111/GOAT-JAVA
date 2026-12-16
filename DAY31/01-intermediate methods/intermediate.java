@@ -72,7 +72,27 @@ public class intermediate {
                     .limit(100)  //limit upto where it has to go
                     .skip(12)  //skiiping this value 
                     .forEach(System.out::println);
-    }
 
-    
-}
+
+            // MaptoInt and maptoDOuble are best methods for replace of interger and double LIst coz they have autoboxing and unboxing 
+            // so ther these methods helps
+
+           int arr[]=new int[5];
+           for (int i : arr) {
+                arr[i]=i*2;
+           }
+
+        
+//             No.	Method	Main Purpose
+// 1	filter()	Select elements using a condition
+// 2	map()	Transform elements
+// 3	mapToInt()	Convert to IntStream
+// 4	mapToDouble()	Convert to DoubleStream
+// 5	flatMap()	Flatten nested streams
+// 6	sorted()	Sort elements
+// 7	limit()	Take first N elements
+// 8	skip()	Skip first N elements
+// 9	distinct()	Remove duplicates
+// 10	peek()	Inspect elements for debugging
+        }
+    }
