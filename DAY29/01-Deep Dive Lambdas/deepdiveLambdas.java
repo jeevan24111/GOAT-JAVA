@@ -30,7 +30,12 @@ public class deepdiveLambdas {
             supplier has a method called get which takes no argument and returns a value
              
         */
+        
+            Calculator c=new Addition();
+            c.additon(5,10,c);
 
+
+ 
 
             Function<Integer,Integer> f = (a) -> a*a;
             /* takes only one argument and returns a value */
@@ -40,14 +45,27 @@ public class deepdiveLambdas {
             /* takes only one argument and returns a boolean value */
             System.out.println(p.test(5));
 
-            Consumer<Integer> c=(a)-> System.out.println(a);
+            Consumer<Integer> c1=(a)-> System.out.println(a);
             /* takes only one argument and returns nothing */
-            c.accept(5);    
+            c1.accept(5);    
 
             Supplier<Integer> s = ()-> 2;
             /* takes no argument and returns a value */
             System.out.println(s.get());
 
     }
+
+   
     
+}
+interface  Calculator{
+    int additon(int a,int b,Calculator c);
+
+}
+
+class Addition implements  Calculator{
+    
+        public int additon(int a,int b){
+            return a+b;
+        }
 }
