@@ -174,9 +174,27 @@ public class Lambdasprimitive {
 
                         /*opertor Family */
 
+                        IntUnaryOperator uo=x->x*3;
+
+                        DoubleUnaryOperator di=x->x*2.2;
+
+                        LongUnaryOperator lo=x->x*2;
 
 
-            
+                        System.out.println(uo.applyAsInt(5));
+                     System.out.println(di.applyAsDouble(2.3));
+                     System.out.println(lo.applyAsLong(23));
+
+
+                     //Binary operator for primitive values'
+
+                     IntBinaryOperator bo=(x,y)->x*y;
+                     DoubleBinaryOperator dbo=(x,y)->x+y;
+                     LongBinaryOperator lbo=(x,y)->x*y+2*(x+y);
+
+                     System.out.println(bo.applyAsInt(2, 7));
+                     System.out.println(dbo.applyAsDouble(23.23, 2.0));
+                     System.out.println(lbo.applyAsLong(23, 2));
 
     }
     
