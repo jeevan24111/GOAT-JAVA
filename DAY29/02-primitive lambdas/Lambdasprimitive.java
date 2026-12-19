@@ -172,6 +172,9 @@ public class Lambdasprimitive {
                         System.out.println(dp.test(22323.23));
 
 
+                        /*opertor Family */
+
+
 
             
 
