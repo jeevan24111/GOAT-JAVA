@@ -28,6 +28,14 @@ public class upcastinandDown {
             // a1.sound();
             a1.eat();
 
+            animal a2=new cat();
+            
+            dog d2=(dog)a2;
+            System.out.println(d2.getClass());
+            //gives exception on run time
+            //we need exception on compilation
+            //not every cat is animal
+
             //here we converted dog class into animal class
 
             //specified class into generalized type 
@@ -54,7 +62,9 @@ public class upcastinandDown {
 
     }
 }
+class cat extends  animal{
 
+}
 class animal{
     void eat(){
         System.out.println("i am eating");
