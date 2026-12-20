@@ -36,7 +36,9 @@ public class extendedgenerics{
 
 }
 
+class anima{
 
+}
 class Testing<T extends  Number>{
     private  T value;
 
@@ -52,4 +54,13 @@ class Testing<T extends  Number>{
         this.value=set;
         
     }
+interface swimmable{
+    abstract void swim();
+
+}
+
+// class Fish extends animal implements swimmable{
+
+// }
+//  class extra<T extends animal & implements swimmable>{
 }

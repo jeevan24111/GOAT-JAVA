@@ -10,6 +10,9 @@ public class javagenerics {
         System.out.println(a2.getvalue());
         System.out.println(a3.getvalue());
 
+        //there was a strict restriction of what data type is passed to class
+
+
         aluesIN<Integer> a5=new aluesIN(20);
        fun(20);
        fun("hello");
@@ -26,12 +29,14 @@ public class javagenerics {
         System.out.println(a3.getvalue()+5);
     }
 
+    //<T> defines the type parameter 
+
     public static  <T> void  fun( T age){
             System.out.println("your age is "+age);
     }
 }
 
-
+//T->type parameter->which type of data type is going to be used here while creating objects
 class aluesIN<T>{  //here t can be any type which is declared at run time
     private T value;
     aluesIN(T value){

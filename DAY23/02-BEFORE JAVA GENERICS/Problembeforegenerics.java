@@ -1,3 +1,6 @@
+import java.util.ArrayList;
+import java.util.List;
+
 public class Problembeforegenerics{
     public static void main(String[] args){
             /* before java generics problem
@@ -5,7 +8,7 @@ public class Problembeforegenerics{
             */
 
             aluesIN a=new aluesIN(23);
-            aluesIN a1=new aluesIN("hello"); //The constructor aluesIN(String) is undefined 
+            // aluesIN a1=new aluesIN("hello"); //The constructor aluesIN(String) is undefined 
             /* here i cannot pass string value into aluesIn class , int is defined  so i want to enter string here
             for that i have to create multiple class with diff data type
 
@@ -15,6 +18,16 @@ public class Problembeforegenerics{
 
          
              */
+            List<Student> marks=new ArrayList<>();
+            marks.add(new Student(34));
+            // marks.add(new Student("hello");
+            //there is no strict rule if there was no generic
+    }
+}
+class Student{
+    int marks;
+    Student(int marks){
+        this.marks=marks;
     }
 }
 
