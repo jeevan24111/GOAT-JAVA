@@ -21,6 +21,7 @@ public class LastNote {
 
         Stack<Integer> plates=new Stack<>();
         plates.push(34);
+        
         plates.push(46);
         plates.push(56);
         plates.push(67);
