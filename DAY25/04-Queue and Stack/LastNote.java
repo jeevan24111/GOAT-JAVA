@@ -1,5 +1,11 @@
 // package DAY25.04-Queue and Stack;
 
+import java.util.Iterator;
+import java.util.LinkedList;
+import java.util.List;
+import java.util.Queue;
+import java.util.Stack;
+
 public class LastNote {
     public static void main(String[] args) {
         /*
@@ -12,6 +18,28 @@ public class LastNote {
 
          THESE ARE LESSyly used in java coz we have better alternatives like arrayList and linkedList
          */
-        
+
+        Stack<Integer> plates=new Stack<>();
+        plates.push(34);
+        plates.push(46);
+        plates.push(56);
+        plates.push(67);
+        System.out.println(plates.pop());
+        System.out.println(plates.peek());
+
+        Iterator<Integer> pl=plates.iterator();
+
+        while (pl.hasNext()) {
+
+            int n=pl.next();
+            System.out.println(n);
+            
+        }
+       Queue<String>movies=new LinkedList<>();
+       movies.offer("DUNE 3");
+       movies.offer("DOOMSDAy");
+       System.out.println(movies.peek());
+       System.out.println(movies.poll());
+       System.out.println(movies);
     }
 }

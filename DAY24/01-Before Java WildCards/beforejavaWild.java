@@ -5,8 +5,9 @@ import java.util.List;
 
 public class beforejavaWild{
     public static void main(String[] args) {
-        /*As we know ,A parent object can point to child object and from that also we can call the methods of parent class not the methods of child class */
+        /*As we know ,A parent object can point to child object and from that also we can call the methods of parent class not the methods of child class *
 
+        /*java wild <?> means unknown type */
         Animal a=new Dog();
         a.eat(); //call dog method coz it is pointing to it 
         a.run();

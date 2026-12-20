@@ -18,7 +18,22 @@ public class readinginList {
         d.add(new Dog());
         reading1(d);
 
+
+        List<Integer>mark=new ArrayList<>(List.of(12,1,2,14,6,7));
+        List<Double> db=new ArrayList<>(List.of(2.2,3.4,5.2));
+
+
+
+
     }
+
+    // public static <T> void read1(<?>  extend     T Number){
+    //     //use extends only for reading a value of class
+    //     // PECS->producer extends consumer super
+    // }
+    // public static void write2(<?> super Integer){
+    //     //use super for writing values 
+    // }
     public static void reading(List<?> a){
         // for(int i=0;i<a.size();i++){
         //     System.out.println(a.);
@@ -35,8 +50,8 @@ public class readinginList {
           }
     }
 }
-
 class Animal{
+
     int age=20;
     String color="black";
 
@@ -57,3 +72,5 @@ class Dog extends Animal{
 class Cat extends Animal{
 
 }
+
+
