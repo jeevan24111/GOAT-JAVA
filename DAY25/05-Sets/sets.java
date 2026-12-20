@@ -17,4 +17,8 @@ public class sets {
             System.out.println(s1);
         }
 
+        // hashSet()->does not give order
+        //linkedhashset ()->preserves insertion order
+        ///treeSet()->stores element in tree order
+
 }
