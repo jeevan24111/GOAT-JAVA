@@ -16,6 +16,17 @@ public class CatchVariables {
                     System.out.println(e.getMessage());
                     System.out.println(e.toString());
                     e.printStackTrace();
+                
                 }
+                /*
+                 ArithmeticException is the exception type.
+e is a reference variable holding the exception object
+
+Method Purpose
+getMessage() Returns the exception message
+toString() Returns exception class name and message
+printStackTrace() Prints exception details and call stack
+For example, getMessage() 
+                */
             }
 }
