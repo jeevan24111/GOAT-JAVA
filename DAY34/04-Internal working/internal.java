@@ -30,6 +30,16 @@ public class internal {
 
 
             MethodA();
+            /*
+              happens internally?
+            JVM executes the division statement.
+            It detects integer division by zero.
+            JVM creates an ArithmeticException object.
+            The exception is thrown.
+            JVM searches for an appropriate exception handler.
+            If no handler is found, the default exception handler terminates the thread and prints an error and stack trace.
+            The important point is that an exception is an object in Java.  
+            */
 
          
     }
