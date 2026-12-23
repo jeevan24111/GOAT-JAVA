@@ -17,7 +17,10 @@ public class handlingException {
 
 
         //B.catch block
+        
+// The catch block handles a matching exception thrown from the try block.
 
+// Important: If an exception occurs inside the try block, the remaining statements in that try block are skipped. Control moves to a matching catch block.
           try{
             int a=10;
             int b=0;
