@@ -12,5 +12,25 @@ public class finalblock {
             System.out.println("hurray i executed");
 
         }
-    }
+        /*The finally block contains cleanup code that normally executes whether an exception occurs or not.
+Example:
+
+                    When is finally useful?
+                    Closing resources.
+                    Releasing locks.
+                    Cleaning up temporary resources.
+                    Performing necessary cleanup after an operation.
+                    Important: finally normally executes, but there are exceptional circumstances where it may not, such as abrupt JVM termination
+                    */
+
+                //                     Difference between try, catch and finally
+                // Block Purpose
+                // try Contains risky code
+                // catch Handles matching exceptions
+                // finally Performs cleanup
+                // Memory trick:
+                // Try = Attempt.
+                // Catch = Handle.
+                // Finally = Cleanup.
+}
 }
