@@ -9,7 +9,8 @@ public class errorsinjava {
         //* when JVM cannot allocate the required memory */
 
         //!2.StackOverflow
-        // 
+        Can occur when recursive method calls consume too much stack memory.
+// Example:
         // test();
     }
 
