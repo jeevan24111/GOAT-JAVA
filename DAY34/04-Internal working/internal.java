@@ -25,6 +25,7 @@ public class internal {
 
          ArithmeticException e= new ArithmeticException("/ by zero");
          System.out.println(e);
+        //  This creates an exception object. Normally, the JVM creates and throws this object when it detects the illegal integer division.
 
          //!5.What is DEfault Exception handling
 
@@ -41,7 +42,23 @@ public class internal {
             The important point is that an exception is an object in Java.  
             */
 
-         
+            //          What happens?
+            // main() calls methodA().
+            // methodA() calls methodB().
+            // methodB() causes an ArithmeticException.
+            // JVM looks for a matching handler in methodB().
+            // If not found, it checks the calling method methodA().
+            // Then it checks main().
+            // This process is called exception propagation or stack unwinding.
+            // If no matching handler is found anywhere in the call stack, the exception reaches the default handler.
+            // The default handler generally:
+            // Displays the exception name.
+            // Displays the exception message.
+            // Prints the stack trace.
+            // Terminates the affected thread.
+            // Memory trick
+            // Exception travels from the method where it occurred towards its caller.
+            // methodB → methodA → main → Default Handler
     }
 
    
