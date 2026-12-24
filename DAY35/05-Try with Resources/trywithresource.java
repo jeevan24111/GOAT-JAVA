@@ -1,4 +1,5 @@
 // package DAY35.05-Try with Resources;
+import java.io.BufferedReader;
 import java.io.FileReader;
 public class trywithresource {
     public static void main(String[] args) {
@@ -59,7 +60,34 @@ public class trywithresource {
                 3. The try block finishes or an exception occurs.
                 4. Java automatically closes the file.
                 5. If an exception needs handling, the matching catch block executes.
+     
+     
+                        Resource	Purpose
+                File	Reading or writing files
+                Database connection	Communicating with a database
+                Network socket	Network communication  
+
+
+                
                 */
-    }
+
+
+                try{
+                    FileReader k1=new FileReader("abc1.txt");
+                    BufferedReader k2=new BufferedReader(k1);
+                }catch(Exception e){
+                    System.out.println(e.getMessage());
+                }
+
+                /*
+                  Traditional try-catch-finally vs try-with-resources
+                Traditional approach	Try-with-resources
+                Manually close resources	Automatically closes resources
+                Usually requires finally	No manual finally required for closing
+                More code	Less code
+                Easy to forget closing	Reduces resource-leak risk
+                */
+
+     }
     
 }
