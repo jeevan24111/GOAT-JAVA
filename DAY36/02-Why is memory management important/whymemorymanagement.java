@@ -27,6 +27,7 @@ public class whymemorymanagement{
         Memory usage keeps increasing.
         Eventually, the application may run out of memory. */
 
+        
             // !B.Performance degradation
             // If an application continuously allocates memory and performs excessive garbage collection, its performance may decrease.
 
