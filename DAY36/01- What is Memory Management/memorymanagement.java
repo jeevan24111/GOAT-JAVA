@@ -27,6 +27,16 @@ public class memorymanagement {
         // new Student() creates a Student object.
         // s1 stores a reference to that object.
         //     }
+
+        /*
+                    Manual vs automatic memory management
+            Manual memory management
+            Languages such as C/C++ allow programmers to manage memory manually using operations such as malloc() and free().
+            Automatic memory management
+            Java uses Garbage Collection (GC) to automatically reclaim memory from eligible unused objects.
+            Remember: Java developers generally do not manually free objects. The JVM's Garbage Collector manages heap memory.
+                    
+        */
 }
 }
 class Student{
